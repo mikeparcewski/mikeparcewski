@@ -10,4 +10,4 @@ My writing explores the same questions: how AI changes the work, where authority
 
 **[Explore Wicked Labs](https://wickedlabs.ai) · [Read my writing](https://medium.com/@mike.parcewski) · [Start with Wicked Studio](https://github.com/mikeparcewski/wicked-studio)**
 
-[Wicked Agile](https://wickedagile.com) is my personal home for the writing, work, and experiments. [Wicked Bits](https://bits.wickedagile.com) is its collection of interactive experiments.
+[Wicked Agile](https://wickedagile.com) is my personal home for the writing, work, and experiments. [Wicked Labs](https://wickedlabs.ai) and [Wicked Bits](https://bits.wickedagile.com) are two of those experiments: agent execution and its controls, and ideas you can explore through interaction. My writing lives on [Medium](https://medium.com/@mike.parcewski).
